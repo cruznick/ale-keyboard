@@ -1,3 +1,0 @@
-(fp_lib_table
-  (lib (name tairakb)(type KiCad)(uri ${KIPRJMOD}/tairakb.pretty)(options "")(descr ""))
-)
