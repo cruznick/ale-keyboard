@@ -17,3 +17,6 @@ fp-info-cache
 
 # OS
 .DS_Store
+
+# KiCad runtime
+*.kicad_prl
